@@ -1,0 +1,38 @@
+{
+  "20261202_False": {
+    "after_end": 20,
+    "early_end_later_announcement": 20,
+    "sue_diff": 0,
+    "quality_diff": 0,
+    "trigger_diff": 0,
+    "rank_day_diff": 0,
+    "days_checked": 3021
+  },
+  "20261202_True": {
+    "after_end": 20,
+    "early_end_later_announcement": 20,
+    "sue_diff": 0,
+    "quality_diff": 0,
+    "trigger_diff": 0,
+    "rank_day_diff": 0,
+    "days_checked": 3021
+  },
+  "20131231_False": {
+    "after_end": 420747,
+    "early_end_later_announcement": 12474,
+    "sue_diff": 0,
+    "quality_diff": 0,
+    "trigger_diff": 0,
+    "rank_day_diff": 0,
+    "days_checked": 1211
+  },
+  "20131231_True": {
+    "after_end": 420747,
+    "early_end_later_announcement": 12474,
+    "sue_diff": 0,
+    "quality_diff": 0,
+    "trigger_diff": 0,
+    "rank_day_diff": 0,
+    "days_checked": 1211
+  }
+}

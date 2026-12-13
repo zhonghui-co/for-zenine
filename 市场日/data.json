@@ -1,0 +1,85 @@
+{
+  "quoted": 15347953,
+  "circ_missing_on_quote": 0,
+  "missing_names": 0,
+  "repaired_links": [
+    [
+      "20130726",
+      "000545.SZ"
+    ]
+  ],
+  "missing_industry": 234549,
+  "samples": {
+    "20090105": {
+      "quote_count": 1527,
+      "pool_count": 1338,
+      "no_industry": 68,
+      "pb_unavailable": 0
+    },
+    "20140701": {
+      "quote_count": 2306,
+      "pool_count": 2220,
+      "no_industry": 68,
+      "pb_unavailable": 4
+    },
+    "20261202": {
+      "quote_count": 5218,
+      "pool_count": 4948,
+      "no_industry": 0,
+      "pb_unavailable": 16
+    }
+  },
+  "retired": 291,
+  "finance": {
+    "stocks": 5516,
+    "signals": 245807,
+    "quality_signals": 4475,
+    "sue_signals": 226516,
+    "only_corrected_periods": 56089,
+    "excluded_periods": 0,
+    "empty_files": 0,
+    "raw_rows": 565852,
+    "periods": 313273,
+    "duplicate_rows": 252536,
+    "earliest_tie_periods": 252151,
+    "missing_share_periods": 49901,
+    "pre_calendar_periods": 12292,
+    "outside_calendar_periods": 5419,
+    "late_periods": 39294,
+    "same_signal_day_drops": 22753,
+    "non_quarter_rows": 42,
+    "invalid_date_rows": 1,
+    "strict": false
+  },
+  "strict": {
+    "stocks": 5516,
+    "signals": 199784,
+    "quality_signals": 3135,
+    "sue_signals": 181254,
+    "only_corrected_periods": 56089,
+    "excluded_periods": 56089,
+    "empty_files": 0,
+    "raw_rows": 565852,
+    "periods": 313273,
+    "duplicate_rows": 252536,
+    "earliest_tie_periods": 252151,
+    "missing_share_periods": 45830,
+    "pre_calendar_periods": 12284,
+    "outside_calendar_periods": 5419,
+    "late_periods": 36213,
+    "same_signal_day_drops": 15768,
+    "non_quarter_rows": 42,
+    "invalid_date_rows": 1,
+    "strict": true
+  },
+  "file_receipt": {
+    "daily": 3869,
+    "finance": 5516,
+    "sw": 62,
+    "hash": "e68fa70665e4862d7c3aedc3dd85f89ae3df6e58fbe417847d20b209044edb5d"
+  },
+  "all": 5516,
+  "days": 4839,
+  "quote_start": "20070104",
+  "quote_end": "20261202"
+}

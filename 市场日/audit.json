@@ -1,0 +1,38 @@
+{
+  "主样本": {
+    "maximum_difference_yuan": 9.313225746154785e-10,
+    "max_holdings": 12,
+    "full_days": 3020,
+    "days": 3021,
+    "delisted": 0,
+    "entries": 674,
+    "open": 12
+  },
+  "样本外": {
+    "maximum_difference_yuan": 1.1641532182693481e-10,
+    "max_holdings": 12,
+    "full_days": 1210,
+    "days": 1211,
+    "delisted": 0,
+    "entries": 282,
+    "open": 12
+  },
+  "主样本-剔除仅更正期": {
+    "maximum_difference_yuan": 9.313225746154785e-10,
+    "max_holdings": 12,
+    "full_days": 3020,
+    "days": 3021,
+    "delisted": 2,
+    "entries": 576,
+    "open": 12
+  },
+  "样本外-剔除仅更正期": {
+    "maximum_difference_yuan": 1.1641532182693481e-10,
+    "max_holdings": 12,
+    "full_days": 1210,
+    "days": 1211,
+    "delisted": 0,
+    "entries": 282,
+    "open": 12
+  }
+}
